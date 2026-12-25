@@ -98,23 +98,31 @@ ITC Table 1.5.2.3 writes the same short HM symbols without parentheses.
 ## 3. The Axis-Convention Difference (Main Finding)
 
 In the **trigonal and hexagonal** systems the second and the third position of an HM symbol refer to
-different directions in Birss and in ITC. For 15 of the 90 groups the same symbol therefore stands for
-two orientations, 30° apart about z, and the tensor forms in Cartesian axes differ (§3.3).
+different directions in Birss and in ITC. With x along **a** in both, the same symbol stands for two
+orientations, 30° apart about z, in 15 of the 90 groups, and the tensor forms in Cartesian axes differ
+(§3.3).
 
 ### 3.1 The rule
 
-Both sources take x along **a** (= **a**<sub>1</sub>) and z along **c**; y is then the direction [120]
-of the lattice. A 2-fold axis is named by its direction, a mirror plane by its **normal**
-(ITC Vol. A, §2.1.3.4 and Table 2.1.3.1).
+Birss fixes the Cartesian axes by the symmetry elements, not by the lattice: z is the main axis, and y a
+2-fold axis or the normal of a mirror plane (p. 35; Table 4a, "Orientation of reference axes"). For these
+groups the book does not say how x and y lie to the a axes. The one figure that shows both, Fig. 1.1b
+(p. 5, a hexagonal close-packed metal), has x along an a axis, antiparallel to **a**<sub>2</sub>.
+
+ITC name the directions of the lattice. A 2-fold axis is named by its direction, a mirror plane by its
+**normal** (ITC Vol. A, §2.1.3.4 and Table 2.1.3.1).
+
+**This comparison takes x along a (= a<sub>1</sub>) and z along c for both**, as birss-app does; y is then
+the direction [120].
 
 | Position | Birss | ITC |
 |---|---|---|
 | 2 | **y** = [120], and the directions at 120° to it | **x** = [100], and [010], [-1-10] |
 | 3 | **x** = [100], and the directions at 120° to it | [1-10], **[120]** = y, [-2-10] |
 
-Birss's rule is that of Table 4a ("Orientation of reference axes") and of the generating matrices:
-σ(2) = [2_y] and σ(4) = [-2_y] put the element of the second position at y (`conventions-reference.md`,
-§2). The two rules exchange the second and the third position.
+The generating matrices follow Birss's rule: σ(2) = [2_y] and σ(4) = [-2_y] put the element of the
+second position at y (`conventions-reference.md`, §2). With x along **a** the two rules exchange the
+second and the third position.
 
 ### 3.2 Example: -6m2 (D<sub>3h</sub>)
 
@@ -143,7 +151,7 @@ as it is:
    - 6'22', 6'mm', -6'2m', -6'm2', -6m'2', 6'/m'mm'.
 
    The grey groups of the first four have the same difference. ITC distinguish the two orientations of
-   the trigonal groups in the full symbol: Birss's 3m is ITC's 31m, not 3m1.
+   the trigonal groups in the full symbol: with x along **a**, Birss's 3m is ITC's 31m, not 3m1.
 3. **It does not, and the symbols differ.** The orientations are the same. This is the case of one group,
    6'/mm'm (Birss) = 6'/mmm' (ITC): the mirror planes normal to the a axes are without a prime in both.
    They are named in the third position by Birss, in the second by ITC.
@@ -194,8 +202,8 @@ for trigonal groups carry a trailing "1" to specify the setting:
 
 | Short (both sources) | ITC full | Meaning of "1" |
 |---|---|---|
-| 32 | 321 | 2-fold labeling at [100], nothing at [110] |
-| 3m | 3m1 | mirror labeling at [100], nothing at [110] |
+| 32 | 321 | 2-fold labeling at [100], nothing at [120] |
+| 3m | 3m1 | mirror labeling at [100], nothing at [120] |
 | -3m | -3 2/m 1 | same |
 
 Birss uses short forms exclusively, which do not encode the setting.
@@ -220,8 +228,8 @@ ITC itself uses different settings for D<sub>3h</sub> in different volumes:
 | ITC Vol. D, Table 1.5.2.3 (magnetic groups) | **-6m2** | m in pos.2, 2 in pos.3 |
 | Birss, Tables 3/6/7 | **-6m2** | m in pos.2, 2 in pos.3 |
 
-Birss prints the symbol of ITC Vol. D, for the orientation that ITC call -62m (§3.2). The ITC Vol. A
-primary listing prefers the other setting. Both are valid representations of the same abstract group.
+Birss prints the symbol of ITC Vol. D, for the orientation that ITC call -62m (§3.2), which is the one of
+the primary listing of ITC Vol. A. Both are valid representations of the same abstract group.
 
 ---
 
@@ -231,13 +239,22 @@ When using Birss's tensor forms (Tables 4b–4f) with ITC crystallographic data:
 
 1. **Monoclinic**: Birss z = ITC b. Relabel tensor components accordingly.
 
-2. **Trigonal/Hexagonal tensor components**: For the groups of §3.3, point 2, the
-   form of Birss belongs to the other setting of ITC (3m to 31m, -6m2 to -62m).
-   For the setting that ITC print, turn the form by 90° about z, which brings the
-   group into the same orientation as a turn by 30°: x becomes y, and y becomes -x.
+2. **Trigonal/Hexagonal tensor components**: For a crystal of one of the groups of
+   §3.3, point 2, in the setting that ITC print, a form in Birss's axes can be used in
+   two ways:
+   - Keep the form, and take y along the element that the second position names, a
+     2-fold axis or the normal of a mirror plane. In this setting it is an a axis.
+   - Keep x along **a**, and turn the form by 90° about z, which brings the group into
+     the same orientation as a turn by 30°: x becomes y, and y becomes -x.
+
+   A cell of Table 7 in parentheses, such as (R_n), is not in the axes of its group: the
+   row of Table 4 holds in axes turned by 30° (`table-7.md`, "Meaning of the brackets").
+   For these groups that row is already the form of the second way. The same goes for the
+   two cells whose parentheses the book omits (`table-7.md`, book errors).
 
 3. **Magnetic group 6'/mm'm**: This is ITC's 6'/mmm', in the same orientation.
-   The components agree, only the symbol differs.
+   The components agree, only the symbol differs. Its cells (R_m) and (R_n) in Table 7
+   are in turned axes too: turn the row of Table 4 by 90° to have x along **a**.
 
 4. **Mirror notation**: Translate ITC m<sub>x</sub> ↔ Birss -2<sub>x</sub>, etc.
 
