@@ -240,8 +240,8 @@ When using Birss's tensor forms (Tables 4b–4f) with ITC crystallographic data:
 1. **Monoclinic**: Birss z = ITC b. Relabel tensor components accordingly.
 
 2. **Trigonal/Hexagonal tensor components**: For a crystal of one of the groups of
-   §3.3, point 2, in the setting that ITC print, a form in Birss's axes can be used in
-   two ways:
+   §3.3, point 2, in the setting of ITC Vol. D, Table 1.5.2.3 (321, 3m1, -6m2, ...), a
+   form in Birss's axes can be used in two ways:
    - Keep the form, and take y along the element that the second position names, a
      2-fold axis or the normal of a mirror plane. In this setting it is an a axis.
    - Keep x along **a**, and turn the form by 90° about z, which brings the group into
@@ -250,7 +250,8 @@ When using Birss's tensor forms (Tables 4b–4f) with ITC crystallographic data:
    A cell of Table 7 in parentheses, such as (R_n), is not in the axes of its group: the
    row of Table 4 holds in axes turned by 30° (`table-7.md`, "Meaning of the brackets").
    For these groups that row is already the form of the second way. The same goes for the
-   two cells whose parentheses the book omits (`table-7.md`, book errors).
+   four cells whose parentheses the book omits, in the rows (-6'2m') and -6m'2'
+   (`table-7.md`, book errors).
 
 3. **Magnetic group 6'/mm'm**: This is ITC's 6'/mmm', in the same orientation.
    The components agree, only the symbol differs. Its cells (R_m) and (R_n) in Table 7
@@ -269,6 +270,6 @@ When using Birss's tensor forms (Tables 4b–4f) with ITC crystallographic data:
 ## Changelog
 
 - **2026-12-25** (issue #7): §3 rewritten. It said that Birss and ITC describe -6m2 and the
-  trigonal groups in the same orientation; they are 30° apart, as the operations printed in ITC
-  Vol. A, Table 3.2.3.2, show. §2.1 lists the second symbol that differs, mm'm' for m'm'm. §2.2,
-  §4.6 and §5 follow.
+  trigonal groups in the same orientation; with x along **a** in both they are 30° apart, as the
+  operations printed in ITC Vol. A, Table 3.2.3.2, show. §2.1 lists the second symbol that differs,
+  mm'm' for m'm'm. §2.2, §4.4, §4.6 and §5 follow.
