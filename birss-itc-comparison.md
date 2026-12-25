@@ -104,16 +104,18 @@ orientations, 30° apart about z, in 15 of the 90 groups, and the tensor forms i
 
 ### 3.1 The rule
 
-Birss fixes the Cartesian axes by the symmetry elements, not by the lattice: z is the main axis, and y a
-2-fold axis or the normal of a mirror plane (p. 35; Table 4a, "Orientation of reference axes"). For these
-groups the book does not say how x and y lie to the a axes. The one figure that shows both, Fig. 1.1b
-(p. 5, a hexagonal close-packed metal), has x along an a axis, antiparallel to **a**<sub>2</sub>.
+Birss fixes the Cartesian axes by the symmetry elements: z is the main axis, and y a 2-fold axis or the
+normal of a mirror plane (p. 35; Table 4a, "Orientation of reference axes"). How they lie to the axes of
+the lattice the book shows by one example, Fig. 1.1b (p. 5, a hexagonal close-packed metal): x is along an
+a axis, antiparallel to **a**<sub>2</sub>. The text to it recommends to relate the coordinate axes to the
+crystallographic axes "in some simple way" (p. 6).
 
 ITC name the directions of the lattice. A 2-fold axis is named by its direction, a mirror plane by its
 **normal** (ITC Vol. A, §2.1.3.4 and Table 2.1.3.1).
 
-**This comparison takes x along a (= a<sub>1</sub>) and z along c for both**, as birss-app does; y is then
-the direction [120].
+**This comparison takes the example as the rule for all trigonal and hexagonal groups**, as birss-app does:
+x along **a** (= **a**<sub>1</sub>) and z along **c**, for Birss as for ITC; y is then the direction [120].
+The book does not state it for the single groups.
 
 | Position | Birss | ITC |
 |---|---|---|
